@@ -1,0 +1,32 @@
+name: Change proposal
+description: A new feature or a change to the language.
+labels: [proposal]
+body:
+-   type: textarea
+    id: problem
+    attributes:
+        label: Problem
+        description: What cannot be written today, or is written badly, with an example.
+    validations:
+        required: true
+-   type: textarea
+    id: proposal
+    attributes:
+        label: Proposal
+        description: The change, and the sections it touches.
+    validations:
+        required: true
+-   type: textarea
+    id: hashes
+    attributes:
+        label: Canonical form and content hashes
+        description: Whether the canonical form or any content hash changes, and for which documents.
+    validations:
+        required: true
+-   type: textarea
+    id: compatibility
+    attributes:
+        label: Documents written today
+        description: Whether they stay valid, and what a reader of an older document must do.
+    validations:
+        required: true
