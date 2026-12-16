@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use GSTL, please cite it using the metadata from this file.
+type: software
+title: GSTL — Graph Schema & Transformation Language
+version: 1.0-draft.0
+abstract: >-
+  GSTL is an open language for declaring, building and evolving property graphs.
+  A GSTL manifest declares a graph's vertex and edge types, how records from
+  files, databases and APIs become vertices and edges, and the typed operations
+  that change the manifest over time. This repository holds the specification,
+  its JSON Schema and conformance vectors.
+authors:
+  - family-names: Belikov
+    given-names: Alexander
+    affiliation: GrowGraph
+    orcid: https://orcid.org/0000-0002-5649-0913
+license: CC-BY-4.0
+repository-code: https://github.com/growgraph/gstl
+url: https://w3id.org/gstl/
+keywords:
+  - GSTL
+  - property graph
+  - graph schema
+  - schema evolution
+  - knowledge graph
+  - JSON Schema
+  - specification

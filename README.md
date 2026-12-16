@@ -30,10 +30,14 @@ GraFlo 2.0.0.
 | [`spec/appendix/`](spec/appendix/) | Tables: defaults, list order, operations, refusal kinds and name references (generated); normal-form rules and schema names (by hand); changes from GraFlo's pre-1.0 form | CC-BY-4.0 |
 | [`schema/`](schema/) | JSON Schemas (2020-12) of a manifest, in authoring form (`gstl-1.0.json`) and normal form (`gstl-1.0-normal.json`), with the operations as `$defs/Operation` | Apache-2.0 |
 | [`conformance/`](conformance/) | Conformance vectors for operations, manifests, the built-in functions and identity digests; the runner is to come | Apache-2.0 |
-| [`tools/`](tools/) | The appendix and vector generators, and the cross-reference check | Apache-2.0 |
+| [`tools/`](tools/) | The appendix and vector generators, the cross-reference check, and the builder of the schema site | Apache-2.0 |
 | [`assets/`](assets/) | The GSTL mark, favicons and social preview | Not licensed |
 
-The schemas' identifiers are `https://ontology.growgraph.dev/gstl/1.0/schema.json` and `https://ontology.growgraph.dev/gstl/1.0/schema-normal.json`.
+The schemas' identifiers are `https://w3id.org/gstl/1.0/schema.json` and
+`https://w3id.org/gstl/1.0/schema-normal.json`. w3id.org redirects them to this
+repository's GitHub Pages, which a tag publishes (`tools/build_site.py`): each
+tag under its own name, never changed afterwards, and `1.0/` as the newest tag of
+the 1.0 line.
 
 ## Regenerating the generated material
 
@@ -70,7 +74,7 @@ JSON.
 ## How to cite
 
 A citation for the specification will be given here once the accompanying
-preprint is public. Until then, cite this repository and its `1.0-draft` tag.
+preprint is public. Until then, cite this repository and its `1.0-draft.0` tag.
 
 ## Licence
 

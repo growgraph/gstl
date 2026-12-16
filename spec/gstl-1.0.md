@@ -131,8 +131,8 @@ Two JSON Schemas (draft 2020-12) describe a manifest:
 
 | File | `$id` | Describes |
 |---|---|---|
-| `schema/gstl-1.0.json` | `https://ontology.growgraph.dev/gstl/1.0/schema.json` | authoring form |
-| `schema/gstl-1.0-normal.json` | `https://ontology.growgraph.dev/gstl/1.0/schema-normal.json` | normal form |
+| `schema/gstl-1.0.json` | `https://w3id.org/gstl/1.0/schema.json` | authoring form |
+| `schema/gstl-1.0-normal.json` | `https://w3id.org/gstl/1.0/schema-normal.json` | normal form |
 
 A conforming document MUST validate against the authoring-form schema, and its
 normal form against the normal-form schema. The authoring-form schema admits

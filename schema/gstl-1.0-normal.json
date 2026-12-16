@@ -8218,7 +8218,7 @@
       "type": "object"
     }
   },
-  "$id": "https://ontology.growgraph.dev/gstl/1.0/schema-normal.json",
+  "$id": "https://w3id.org/gstl/1.0/schema-normal.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
   "description": "Canonical config contract for graph schema, ingestion, and bindings.",
