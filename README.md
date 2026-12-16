@@ -5,6 +5,7 @@
 [![JSON Schema](https://img.shields.io/badge/JSON_Schema-2020--12-224777)](schema/gstl-1.0.json)
 [![Spec license](https://img.shields.io/badge/spec_license-CC--BY--4.0-224777)](LICENSE-SPEC)
 [![Code license](https://img.shields.io/badge/code_license-Apache--2.0-224777)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25306481.svg)](https://doi.org/10.5281/zenodo.25306481)
 [![Reference implementation](https://img.shields.io/badge/reference_implementation-GraFlo_%E2%89%A5_2.0-224777)](https://pypi.org/project/graflo/)
 
 GSTL is an open language for declaring, building and evolving property graphs.
@@ -73,8 +74,10 @@ JSON.
 
 ## How to cite
 
-A citation for the specification will be given here once the accompanying
-preprint is public. Until then, cite this repository and its `1.0-draft.0` tag.
+Cite the archived specification, [doi:10.5281/zenodo.25306481](https://doi.org/10.5281/zenodo.25306481)
+(every version; each version has its own DOI on that page). [`CITATION.cff`](CITATION.cff)
+holds the metadata. A citation for the accompanying preprint will be added here
+once it is public.
 
 ## Licence
 

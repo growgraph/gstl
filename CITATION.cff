@@ -3,6 +3,15 @@ message: If you use GSTL, please cite it using the metadata from this file.
 type: software
 title: GSTL — Graph Schema & Transformation Language
 version: 1.0-draft.0
+date-released: '2026-12-16'
+doi: 10.5281/zenodo.25306481
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25306481
+    description: Concept DOI, resolving to the latest archived version
+  - type: doi
+    value: 10.5281/zenodo.25306482
+    description: GSTL 1.0-draft.0
 abstract: >-
   GSTL is an open language for declaring, building and evolving property graphs.
   A GSTL manifest declares a graph's vertex and edge types, how records from
