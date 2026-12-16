@@ -1,0 +1,5 @@
+# The generators run in a GraFlo environment; the seed and the checks use only
+# the standard library. Markdown stays out: the appendices keep the bytes their
+# generator wrote.
+target-version = "py312"
+extend-exclude = ["*.md"]

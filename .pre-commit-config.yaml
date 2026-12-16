@@ -1,0 +1,41 @@
+# Generated files (the JSON Schemas, Appendices A to E, the vector files) keep
+# the bytes their generator wrote: no hook rewrites them, and no hook
+# reformats JSON.
+repos:
+-   repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+    -   id: check-merge-conflict
+    -   id: check-added-large-files
+        args: [--maxkb=2000]
+    -   id: check-json
+    -   id: check-yaml
+    -   id: end-of-file-fixer
+        exclude: ^(schema/|spec/appendix/[A-E]-|conformance/vectors/)
+    -   id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+        exclude: ^(schema/|spec/appendix/[A-E]-|conformance/vectors/)
+
+-   repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.17.7
+    hooks:
+    -   id: ruff-check
+        args: [--fix]
+    -   id: ruff-format
+
+-   repo: local
+    hooks:
+    # Every §, appendix, vector section and relative link resolves
+    -   id: check-refs
+        name: cross-references resolve
+        entry: uv run --script tools/check_refs.py
+        language: system
+        files: \.(md|py|json)$
+        pass_filenames: false
+
+    # This repository stands alone: no paths into a surrounding checkout
+    -   id: no-external-doc-paths
+        name: no external doc paths
+        language: pygrep
+        entry: '(?i)docs/(design|reports|ISSUES|ROADMAP|PLANNING)|benchmarking/|papers/|platform-demos/|\bworkspace\b'
+        files: \.(md|py|json)$

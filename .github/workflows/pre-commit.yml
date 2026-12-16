@@ -1,0 +1,39 @@
+name: pre-commit
+
+on:
+    pull_request:
+    push:
+        branches: [main]
+
+concurrency:
+    group: pre-commit-${{ github.workflow }}-${{ github.ref }}
+    cancel-in-progress: true
+
+permissions:
+    contents: read
+
+jobs:
+    pre-commit:
+        runs-on: ubuntu-latest
+        steps:
+        -   uses: actions/checkout@v7
+
+        # uv runs pre-commit and the cross-reference check
+        -   name: Install uv
+            uses: astral-sh/setup-uv@v10.3.0
+            with:
+                version: "0.12.21"
+                python-version: "3.12"
+
+        -   name: Cache pre-commit
+            uses: actions/cache@v6
+            with:
+                path: ~/.cache/pre-commit
+                key: pre-commit-${{ runner.os }}-${{ hashFiles('.pre-commit-config.yaml') }}
+
+        -   name: Run pre-commit
+            run: uvx pre-commit run --all-files
+
+        -   name: Print diff on failure
+            if: failure()
+            run: git diff
