@@ -350,7 +350,7 @@ Canonicalization Scheme (JCS, RFC 8785), encoded as UTF-8. In particular:
 - strings are written as UTF-8, escaping only `"`, `\` and the control
   characters U+0000 to U+001F;
 - numbers are written as ECMAScript writes an IEEE 754 binary64 value:
-  `1.0` is `1`, `1e16` is `10000000000000000`, `1e-7` is `1e-7`.
+  `1.0` is `1`, `1e15` is `1000000000000000`, `1e-7` is `1e-7`.
 
 The value MUST satisfy §3.1; a processor that meets a value outside it (NaN, an
 infinity, an unrepresentable integer, a value that is not JSON) MUST refuse,

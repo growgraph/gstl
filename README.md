@@ -30,7 +30,7 @@ GraFlo 2.0.0.
 | [`spec/gstl-1.0.md`](spec/gstl-1.0.md) | The specification text | CC-BY-4.0 |
 | [`spec/appendix/`](spec/appendix/) | Tables: defaults, list order, operations, refusal kinds and name references (generated); normal-form rules and schema names (by hand); changes from GraFlo's pre-1.0 form | CC-BY-4.0 |
 | [`schema/`](schema/) | JSON Schemas (2020-12) of a manifest, in authoring form (`gstl-1.0.json`) and normal form (`gstl-1.0-normal.json`), with the operations as `$defs/Operation` | Apache-2.0 |
-| [`conformance/`](conformance/) | Conformance vectors for operations, manifests, the built-in functions and identity digests; the runner is to come | Apache-2.0 |
+| [`conformance/`](conformance/) | Conformance vectors for operations, manifests, the built-in functions, identity digests and blank keys, and a standard-library runner built from this specification | Apache-2.0 |
 | [`tools/`](tools/) | The appendix and vector generators, the cross-reference check, and the builder of the schema site | Apache-2.0 |
 | [`assets/`](assets/) | The GSTL mark, favicons and social preview | Not licensed |
 

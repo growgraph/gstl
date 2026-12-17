@@ -20,10 +20,20 @@ validates against the JSON Schema, and the canonical form of an operation
 vector validates against `$defs/Operation`.
 
 To come: vectors for commits (§7.2), refusals (Appendix D) and the refused
-spellings of Appendix F, and a runner that uses only a language's standard
-library.
+spellings of Appendix F.
 
-`seed/` holds a first, standard-library-only implementation of the pre-1.0
-canonical form (`graflo/canon@9`, Appendix H) and its ids, built from the spec
-text, the appendices and the JSON Schema. It is the starting point of the
-runner, not a conformance suite yet, and has still to move to `gstl/canon@1`.
+## The runner
+
+`runner/` implements what the vectors check, from the specification text, the
+appendices and the normal-form JSON Schema alone, with Python's standard
+library: the canonical rendering (§6.4), the rules of Appendix F, the canonical
+form and hashes (§6), identity digests and blank keys (§6.8 to §6.10), and the
+built-in functions (§11).
+
+```bash
+uv run --script conformance/runner/run.py              # every vector file
+uv run --script conformance/runner/run.py -v conformance/vectors/ops.json   # one file, failures shown
+```
+
+It prints the vectors passed per file and exits non-zero on any failure. It pins
+Python 3.12, whose `unicodedata` is Unicode 15.0 (§11.2).

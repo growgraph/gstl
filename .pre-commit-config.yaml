@@ -33,6 +33,14 @@ repos:
         files: \.(md|py|json)$
         pass_filenames: false
 
+    # The standard-library runner agrees with every conformance vector
+    -   id: conformance-runner
+        name: conformance vectors pass
+        entry: uv run --script conformance/runner/run.py
+        language: system
+        files: ^(conformance|schema|spec)/
+        pass_filenames: false
+
     # This repository stands alone: no paths into a surrounding checkout
     -   id: no-external-doc-paths
         name: no external doc paths
