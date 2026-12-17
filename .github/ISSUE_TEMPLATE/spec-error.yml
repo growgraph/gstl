@@ -1,0 +1,30 @@
+name: Specification error or ambiguity
+description: A section that is wrong, contradicts another, or can be read two ways.
+labels: [spec]
+body:
+-   type: input
+    id: section
+    attributes:
+        label: Section
+        description: The section or appendix, e.g. §6.4 or Appendix F S5.
+    validations:
+        required: true
+-   type: input
+    id: version
+    attributes:
+        label: Version
+        description: The tag or commit you read, e.g. 1.0-draft.0.
+    validations:
+        required: true
+-   type: textarea
+    id: problem
+    attributes:
+        label: What is wrong
+        description: Quote the text, then say what is wrong or what the two readings are.
+    validations:
+        required: true
+-   type: textarea
+    id: suggestion
+    attributes:
+        label: Suggested text
+        description: Optional.

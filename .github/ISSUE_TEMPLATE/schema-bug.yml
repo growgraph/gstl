@@ -1,0 +1,39 @@
+name: JSON Schema bug
+description: A manifest the JSON Schema accepts or refuses wrongly.
+labels: [schema]
+body:
+-   type: dropdown
+    id: schema
+    attributes:
+        label: Schema
+        options:
+        -   schema.json (authoring form)
+        -   schema-normal.json (normal form)
+    validations:
+        required: true
+-   type: input
+    id: version
+    attributes:
+        label: Version
+        description: The tag, e.g. 1.0-draft.0.
+    validations:
+        required: true
+-   type: textarea
+    id: manifest
+    attributes:
+        label: Smallest manifest that shows it
+        render: yaml
+    validations:
+        required: true
+-   type: textarea
+    id: expected
+    attributes:
+        label: Expected and actual
+        description: What the schema does, what the specification says it should do, and the section.
+    validations:
+        required: true
+-   type: input
+    id: validator
+    attributes:
+        label: Validator
+        description: The validator and its version.

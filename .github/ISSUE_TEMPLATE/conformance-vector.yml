@@ -1,0 +1,34 @@
+name: Conformance vector
+description: An expected outcome you believe is wrong, or a case no vector covers.
+labels: [conformance]
+body:
+-   type: dropdown
+    id: kind
+    attributes:
+        label: Kind
+        options:
+        -   An expected outcome is wrong
+        -   A case is missing
+    validations:
+        required: true
+-   type: input
+    id: vector
+    attributes:
+        label: File and vector
+        description: e.g. conformance/vectors/ops.json, or the file a new vector belongs in.
+    validations:
+        required: true
+-   type: input
+    id: section
+    attributes:
+        label: Section
+        description: The section the vector checks.
+    validations:
+        required: true
+-   type: textarea
+    id: detail
+    attributes:
+        label: Input, expected and actual
+        description: The input, the outcome you expect from the specification, and the outcome your implementation gives.
+    validations:
+        required: true

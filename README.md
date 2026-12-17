@@ -72,6 +72,12 @@ with `tools/check_refs.py` that every § reference, appendix, vector `section`
 and relative link resolves. No hook rewrites a generated file or reformats
 JSON.
 
+## Contributing
+
+Reports of errors and ambiguities are welcome as issues; see
+[`CONTRIBUTING.md`](CONTRIBUTING.md). A pull request is merged once its author
+has accepted the [Growgraph CLA](CLA.md).
+
 ## How to cite
 
 Cite the archived specification, [doi:10.5281/zenodo.25306481](https://doi.org/10.5281/zenodo.25306481)
